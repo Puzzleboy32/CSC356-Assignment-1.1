@@ -1,0 +1,25 @@
+/*This styles the top menu bar*/
+.menu {
+  background-color: #A65432;
+  padding: 15px;
+}
+/*This styles the inside menu bar*/
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 18px;
+}
+/*This styles when  the text in side the menu bar*/
+.menu a:hover {
+  text-decoration: underline;
+}
+/*This styles the only that says Heading 1*/
+h1 {
+  color: #A65432;
+  font-family: Arial, sans-serif;
+}
+/*This change font size only on paragraph.*/
+p {
+  font-size: 18px;
+}
